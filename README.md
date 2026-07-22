@@ -23,5 +23,5 @@ Python
 
 Pandas
 
-Jupyter Notebook / Google Colab
+Vs code / Google Colab
 
